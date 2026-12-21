@@ -32,8 +32,8 @@ A secure authentication REST API built with **Node.js**, **Express**, **JWT**, *
 ## 🛠️ Setup Instructions
 
 ```bash
-1:git clone https://github.com/calibr31/authenticat-jwt.git
-2:cd /authenticat-jwt
+1:git clone https://github.com/mehranseyfii/authenticate-JWT.git
+2:cd authenticate-JWT
 3:npm install
 4:Create a .env file in the root directory and add the following variables: PORT,DB_URI, ACCESS_TOKEN_SECRET, and REFRESH_TOKEN_SECRET{
     example:PORT=3000
@@ -49,4 +49,4 @@ A secure authentication REST API built with **Node.js**, **Express**, **JWT**, *
  */*
 -/-
 
-@calibr31
+@mehranseyfii

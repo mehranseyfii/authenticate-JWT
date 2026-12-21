@@ -7,7 +7,7 @@
     "dev": "nodemon src/app.js"
   },
   "keywords": [],
-  "author": "calibr31",
+  "author": "mehranseyfii",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
